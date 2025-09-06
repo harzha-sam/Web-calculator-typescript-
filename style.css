@@ -1,0 +1,43 @@
+#bodyPanal {
+    background-color: aquamarine;
+    width: 500px;
+    margin: 0 auto;
+    margin-top: 5%;
+    border-radius: 15px;
+    text-align: center;
+}
+
+input {
+    background-color: rgb(206, 227, 237);
+    width: 150px;
+    height: 20px;
+    padding: 5px;
+    margin: 5px;
+    border: 2px solid rgb(46, 16, 196);
+    border-radius: 8px;
+    text-align: center;
+
+}
+
+#btnPanal{
+    display: block;
+    padding: 30px 130px;
+}
+
+button.numBtn {
+    width: 50px;
+    height: 50px;
+    font-size: large;
+    border: 2px solid rgb(100, 100, 100);
+    border-radius: 50px;
+    background-color: orange;
+    margin: 1px 0;
+}
+
+#add, #sub, #mul, #div, #equel{
+    background-color: rgb(66, 65, 65);
+    color: white;
+    border: 2px solid black;
+}
+
+
